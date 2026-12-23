@@ -7,6 +7,7 @@
 axios
 body-parser
 cross-spawn
+es-toolkit
 follow-redirects
 parse5
 proxy-addr
